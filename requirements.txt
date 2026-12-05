@@ -1,0 +1,29 @@
+
+# Google APIs and OAuth
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+
+# Environment configuration
+python-dotenv
+
+# AI integration
+google-genai
+
+# PDF processing
+PyMuPDF
+
+# Data processing
+pandas
+
+# Notifications
+python-telegram-bot
+
+# Scheduling
+APScheduler
+
+# Dashboard
+streamlit
+
+# HTTP requests
+requests
